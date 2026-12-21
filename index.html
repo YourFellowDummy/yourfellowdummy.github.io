@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YourFellowDummy</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+  <style>
+    :root {
+      --bg: #dedcc2;
+      --fog: #b7bb8a;
+      --text: #261a38;
+      --faded: #52466a;
+      --accent: #53287a;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #261a38;
+        --fog: #565c34;
+        --text: #eeeddc;
+        --faded: #c3bbd3;
+        --accent: #b5bd5c;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 "IBM Plex Sans", sans-serif;
+    }
+
+    header {
+      padding: 80px 24px 32px;
+      background: radial-gradient(ellipse at 75% 40%, var(--fog), transparent 65%);
+    }
+
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    h1, h2 {
+      font-family: "Pixelify Sans", monospace;
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 9vw, 4rem);
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    h2.pc {
+      margin-top: 40px;
+    }
+
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 4px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      padding: 6px 12px;
+      border: 2px solid var(--accent);
+      text-decoration: none;
+    }
+
+    nav a.active {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    main {
+      padding: 16px 24px 64px;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 2px dotted var(--fog);
+    }
+
+    li span {
+      color: var(--faded);
+      white-space: nowrap;
+    }
+
+    footer {
+      color: var(--faded);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>YourFellowDummy</h1>
+      <p>Indie developer making small PSX-style horror games.</p>
+      <nav>
+        <a href="#games">Games</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#support">Support</a>
+        <a href="#terms">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="games">
+      <h2>VR</h2>
+      <ul>
+        <li>Bananaz Tag <span>2024-2025</span></li>
+        <li>Shadow Chimp <span>2024-2026</span></li>
+        <li>Shadow Chimp Rebirth <span>2026</span></li>
+        <li>Bananaz Tag Redux <span>2026</span></li>
+        <li>Open Range XR Playground <span>2026-present</span></li>
+      </ul>
+      <h2 class="pc">PC</h2>
+      <ul>
+        <li>Containment 87 <span>2026</span></li>
+        <li>Containment 87 Remastered <span>2026-present</span></li>
+        <li>Project WWI <span>TBA</span></li>
+      </ul>
+    </section>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>Last updated December 20, 2026. This covers games published by YourFellowDummy.</p>
+      <h3>What we collect and process</h3>
+      <p>An account identifier (a custom or device-based ID), your in-game name, in-game currency, owned cosmetics, game progress and rankings, and ban records. During online play we also process your IP address, room codes and the head, hand and body movement of your avatar.</p>
+      <h3>How we use it</h3>
+      <p>To sign you in, save your progress and items, run multiplayer, show your name and avatar to other players, and prevent cheating and abuse. We do not sell your data or use it for advertising.</p>
+      <h3>Who processes it</h3>
+      <p>Microsoft PlayFab handles accounts and game data. Photon (Exit Games) handles multiplayer networking. Meta's own privacy policy covers your headset and Meta account.</p>
+      <h3>How long we keep it</h3>
+      <p>For as long as your account exists, or until you ask us to delete it.</p>
+      <h3>Deleting your data</h3>
+      <p>Any player, in any region, can ask for deletion at no cost. Email <a href="mailto:yourfellowdumbass@gmail.com">yourfellowdumbass@gmail.com</a> with your in-game name and the games you played. We may ask for details to confirm the account is yours, and we delete the data within 30 days. We may keep the minimum needed to enforce a ban or meet a legal obligation.</p>
+    </section>
+    <section id="support">
+      <h2>Support</h2>
+      <p>For bugs, account problems, reports or ban appeals, email <a href="mailto:yourfellowdumbass@gmail.com">yourfellowdumbass@gmail.com</a>. Include your in-game name, the game and what happened.</p>
+    </section>
+    <section id="terms">
+      <h2>Terms of Service</h2>
+      <p>By playing our games you agree to these terms.</p>
+      <h3>Play fair</h3>
+      <p>No cheating, modded clients, exploiting, harassment, hate speech or sexual content. We can suspend or ban accounts that break these rules.</p>
+      <h3>Items and currency</h3>
+      <p>In-game items and currency are licensed to you for use in the game and have no cash value outside it. Refunds for purchases follow the Meta Horizon Store's policies.</p>
+      <h3>Changes and liability</h3>
+      <p>Games are provided as is. We may update, change or shut them down, and may update these terms here. Nothing here limits rights you have under the law.</p>
+    </section>
+    <footer>© 2026 YourFellowDummy</footer>
+  </main>
+  
+  <script>
+    // tabs
+    const pages = ["games", "privacy", "support", "terms"];
+
+    function showPage() {
+      let current = location.hash.replace("#", "");
+      if (!pages.includes(current)) {
+        current = "games";
+      }
+
+      for (const page of pages) {
+        document.getElementById(page).hidden = page !== current;
+      }
+
+      for (const link of document.querySelectorAll("nav a")) {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+      }
+    }
+
+    window.addEventListener("hashchange", showPage);
+    showPage();
+  </script>
+</body>
+</html>
